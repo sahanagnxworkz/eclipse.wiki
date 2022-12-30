@@ -32,7 +32,7 @@ JDK installtion(javac java )JRE , JVM NotePad ++ basic program(main)Byte Code Pl
 Exceptions Handling
 Try & Catch blocks
 **# Crud Operations:**
-6pakages
+_7pakages_
 1.dto
 2.repository
 3.service
